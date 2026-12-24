@@ -1,3 +1,3 @@
-# Input Director Mac Releases
+# Traverse releases
 
-Public release downloads and signed update feed (`latest.json`) for Input Director Mac.
+Public release downloads and signed update feeds for Traverse on Mac and Windows.
